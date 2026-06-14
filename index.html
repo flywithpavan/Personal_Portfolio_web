@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavan Shirsath — AI Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__brand">
+      <span class="nav__logo">PS</span>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#experience" class="nav__link">Experience</a></li>
+      <li><a href="#skills" class="nav__link">Skills</a></li>
+      <li><a href="#projects" class="nav__link">Projects</a></li>
+      <li><a href="#education" class="nav__link">Education</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+      <li><a href="AI_Pavan_resume.pdf" class="nav__cta" download>Resume</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__glow hero__glow--1"></div>
+    <div class="hero__glow hero__glow--2"></div>
+    <div class="hero__content">
+      <div class="hero__text">
+        <div class="hero__greeting">
+          <span class="hero__tag">&lt;AI Engineer /&gt;</span>
+        </div>
+        <h1 class="hero__name">PAVAN<br /><span class="hero__name--accent">SHIRSATH</span></h1>
+        <div class="hero__roles">
+          <span class="hero__role-prefix">Building </span>
+          <span class="hero__typewriter" id="typewriter"></span>
+          <span class="hero__cursor">|</span>
+        </div>
+        <p class="hero__bio">
+          AI Engineer & Software Developer crafting intelligent systems that solve real-world problems.
+          Specializing in Generative AI, Multi-Agent Systems, LLM Applications &amp; AI Automation.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="AI_Pavan_resume.pdf" class="btn btn--outline" download>Download Resume</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num">9.05</span>
+            <span class="hero__stat-label">CGPA</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">4+</span>
+            <span class="hero__stat-label">AI Projects</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">2026</span>
+            <span class="hero__stat-label">Graduating</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__photo-wrap">
+          <div class="hero__photo-ring"></div>
+          <img src="pavan.jpg" alt="Pavan Shirsath" class="hero__photo" />
+          <div class="hero__photo-badge hero__photo-badge--motivation">
+          </div>
+        </div>
+        <div class="hero__roles-card">
+          <div class="hero__roles-card-header">
+            <span class="roles-card__icon">🎯</span>
+            <span class="roles-card__title">Open to Roles</span>
+            <span class="roles-card__dot"></span>
+          </div>
+          <div class="hero__roles-list">
+            <div class="role-chip role-chip--primary">
+              <span class="role-chip__icon">🤖</span>
+              <span>AI Engineer</span>
+            </div>
+            <div class="role-chip role-chip--primary">
+              <span class="role-chip__icon">✨</span>
+              <span>GenAI Engineer</span>
+            </div>
+            <div class="role-chip">
+              <span class="role-chip__icon">🧠</span>
+              <span>LLM Engineer</span>
+            </div>
+            <div class="role-chip">
+              <span class="role-chip__icon">🔗</span>
+              <span>AI Automation Engineer</span>
+            </div>
+            <div class="role-chip">
+              <span class="role-chip__icon">🏗️</span>
+              <span>Agentic AI Developer</span>
+            </div>
+            <div class="role-chip">
+              <span class="role-chip__icon">💻</span>
+              <span>Software Engineer</span>
+            </div>
+            <div class="role-chip">
+              <span class="role-chip__icon">🐍</span>
+              <span>Python Developer</span>
+            </div>
+          </div>
+          <p class="hero__roles-card-note">🚀 Available for full-time &amp; internship roles</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow">Who I Am</span>
+        <h2 class="section__title">About Me</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__content">
+          <p class="about__intro">
+            I am <strong>Pavan Shirsath</strong>, an AI Engineer and Software Developer passionate about building intelligent systems that solve real-world problems.
+          </p>
+          <p class="about__text">
+            Currently working as an <strong>AI Engineer Intern at RIB Software</strong>, I specialize in Generative AI, Multi-Agent Systems, LLM Applications, RAG Pipelines, and AI Automation.
+          </p>
+          <p class="about__text">
+            My focus is on transforming ideas into scalable AI products by combining software engineering principles with cutting-edge AI technologies — from autonomous job application systems to agentic AI workflows and intelligent automation solutions.
+          </p>
+          <p class="about__text">
+            Beyond engineering, I'm a <strong>content creator</strong> sharing insights on AI, technology, and innovation, continuously bridging the gap between advanced AI research and practical business solutions.
+          </p>
+          <div class="about__tags">
+            <span class="tag">🤖 AI Engineer</span>
+            <span class="tag">🧠 GenAI Developer</span>
+            <span class="tag">📝 Content Creator</span>
+            <span class="tag">🚀 Tech Enthusiast</span>
+          </div>
+        </div>
+        <div class="about__cards">
+          <div class="about__card about__card--glow">
+            <div class="about__card-icon">⚡</div>
+            <h3>AI Engineering</h3>
+            <p>Multi-agent systems, LLM orchestration, RAG pipelines, and production-grade AI automation.</p>
+          </div>
+          <div class="about__card">
+            <div class="about__card-icon">🔗</div>
+            <h3>Agentic Systems</h3>
+            <p>LangChain, LangGraph, autonomous workflows, and intelligent agent frameworks.</p>
+          </div>
+          <div class="about__card">
+            <div class="about__card-icon">☁️</div>
+            <h3>Cloud & DevOps</h3>
+            <p>Azure DevOps, Docker, Kubernetes, and enterprise cloud infrastructure.</p>
+          </div>
+          <div class="about__card">
+            <div class="about__card-icon">📊</div>
+            <h3>Content Creation</h3>
+            <p>LinkedIn posts, YouTube videos, and technical blogs on AI and emerging tech.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow">Work History</span>
+        <h2 class="section__title">Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline__item timeline__item--active">
+          <div class="timeline__marker">
+            <div class="timeline__dot"></div>
+            <div class="timeline__line"></div>
+          </div>
+          <div class="timeline__card">
+            <div class="timeline__meta">
+              <span class="timeline__date">March 2026 — Present</span>
+              <span class="timeline__badge timeline__badge--active">Current</span>
+            </div>
+            <h3 class="timeline__role">AI Engineer Intern</h3>
+            <p class="timeline__company">RIB Software</p>
+            <ul class="timeline__points">
+              <li>Working on real-world agentic AI systems in a corporate environment, contributing to production-grade cloud monitoring and automation projects.</li>
+              <li>Developed and deployed multi-agent pipelines using <strong>LangChain</strong> and <strong>LangGraph</strong> for intelligent log analysis and incident classification.</li>
+              <li>Gained hands-on exposure to enterprise AI workflows, <strong>Azure DevOps</strong> integration, and agentic task automation at scale.</li>
+              <li>Collaborated with senior engineers on AI-powered observability platforms for cloud-native infrastructure.</li>
+            </ul>
+            <div class="timeline__tech">
+              <span>LangChain</span><span>LangGraph</span><span>Azure DevOps</span><span>Docker</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker">
+            <div class="timeline__dot"></div>
+            <div class="timeline__line"></div>
+          </div>
+          <div class="timeline__card">
+            <div class="timeline__meta">
+              <span class="timeline__date">June 2025 — December 2025</span>
+            </div>
+            <h3 class="timeline__role">Executive & Technical Role</h3>
+            <p class="timeline__company">Motion Media Agency</p>
+            <ul class="timeline__points">
+              <li>Managed client meetings and coordinated cross-functional teams to deliver projects on schedule.</li>
+              <li>Developed and maintained the agency's official website, ensuring performance and reliability.</li>
+            </ul>
+            <div class="timeline__tech">
+              <span>Web Development</span><span>Client Management</span><span>Team Coordination</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker">
+            <div class="timeline__dot"></div>
+          </div>
+          <div class="timeline__card">
+            <div class="timeline__meta">
+              <span class="timeline__date">December 2024 — February 2025</span>
+            </div>
+            <h3 class="timeline__role">Web Developer</h3>
+            <p class="timeline__company">Softcrowd Technology</p>
+            <ul class="timeline__points">
+              <li>Developed and maintained web applications using modern frontend technologies.</li>
+              <li>Collaborated with design and backend teams to deliver end-to-end web solutions.</li>
+            </ul>
+            <div class="timeline__tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow">Technical Arsenal</span>
+        <h2 class="section__title">Skills</h2>
+      </div>
+      <div class="skills__grid">
+
+        <div class="skills__category">
+          <h3 class="skills__cat-title"><span class="skills__cat-icon">🐍</span> Languages & Databases</h3>
+          <div class="skills__pills">
+            <span class="skill-pill skill-pill--primary">Python</span>
+            <span class="skill-pill">SQL</span>
+            <span class="skill-pill">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skills__category">
+          <h3 class="skills__cat-title"><span class="skills__cat-icon">🧠</span> AI / LLM Frameworks</h3>
+          <div class="skills__pills">
+            <span class="skill-pill skill-pill--primary">LangChain</span>
+            <span class="skill-pill skill-pill--primary">LangGraph</span>
+            <span class="skill-pill">RAG Pipelines</span>
+            <span class="skill-pill">Prompt Engineering</span>
+            <span class="skill-pill">Agentic AI</span>
+            <span class="skill-pill">Multi-Agent Systems</span>
+          </div>
+        </div>
+
+        <div class="skills__category">
+          <h3 class="skills__cat-title"><span class="skills__cat-icon">🤖</span> Generative AI & LLMs</h3>
+          <div class="skills__pills">
+            <span class="skill-pill skill-pill--primary">OpenAI GPT</span>
+            <span class="skill-pill">Google Gemini</span>
+            <span class="skill-pill">Claude API</span>
+            <span class="skill-pill">DeepSeek</span>
+            <span class="skill-pill">Llama 3</span>
+            <span class="skill-pill">Groq</span>
+            <span class="skill-pill">LLM Orchestration</span>
+          </div>
+        </div>
+
+        <div class="skills__category">
+          <h3 class="skills__cat-title"><span class="skills__cat-icon">🔍</span> Vector Databases</h3>
+          <div class="skills__pills">
+            <span class="skill-pill skill-pill--primary">ChromaDB</span>
+            <span class="skill-pill">Semantic Search</span>
+            <span class="skill-pill">Embedding Pipelines</span>
+          </div>
+        </div>
+
+        <div class="skills__category">
+          <h3 class="skills__cat-title"><span class="skills__cat-icon">☁️</span> Cloud & DevOps</h3>
+          <div class="skills__pills">
+            <span class="skill-pill skill-pill--primary">Azure DevOps</span>
+            <span class="skill-pill skill-pill--primary">Docker</span>
+            <span class="skill-pill">Kubernetes</span>
+            <span class="skill-pill">AWS</span>
+            <span class="skill-pill">GCP</span>
+          </div>
+        </div>
+
+        <div class="skills__category">
+          <h3 class="skills__cat-title"><span class="skills__cat-icon">🌐</span> Web & Frameworks</h3>
+          <div class="skills__pills">
+            <span class="skill-pill">FastAPI</span>
+            <span class="skill-pill">Streamlit</span>
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">JavaScript</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- AI engineering capabilities strip -->
+      <div class="skills__capabilities">
+        <div class="skills__cap-item">
+          <span class="skills__cap-icon">🤖</span>
+          <span>Multi-Agent Systems</span>
+        </div>
+        <div class="skills__cap-item">
+          <span class="skills__cap-icon">🧠</span>
+          <span>LLM Applications</span>
+        </div>
+        <div class="skills__cap-item">
+          <span class="skills__cap-icon">📚</span>
+          <span>RAG Systems</span>
+        </div>
+        <div class="skills__cap-item">
+          <span class="skills__cap-icon">⚡</span>
+          <span>AI Automation</span>
+        </div>
+        <div class="skills__cap-item">
+          <span class="skills__cap-icon">🔍</span>
+          <span>Validation Engines</span>
+        </div>
+        <div class="skills__cap-item">
+          <span class="skills__cap-icon">🔗</span>
+          <span>Workflow Orchestration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow">What I've Built</span>
+        <h2 class="section__title">Featured Projects</h2>
+      </div>
+
+      <!-- Featured project 1 — large card -->
+      <div class="project-featured">
+        <div class="project-featured__content">
+          <span class="project-featured__label">Multi-Agent System</span>
+          <h3 class="project-featured__title">AI Job Agent</h3>
+          <p class="project-featured__desc">
+            A production-grade job scraping and analysis system using a hybrid architecture — deterministic code for accuracy, LLM intelligence for semantic understanding. An 8-layer, 24-step pipeline that scrapes job boards, validates listings, performs semantic AI analysis, and ranks opportunities by priority score.
+          </p>
+          <div class="project-featured__highlights">
+            <div class="project-featured__hl">
+              <strong>8 Layers</strong>
+              <span>Architecture</span>
+            </div>
+            <div class="project-featured__hl">
+              <strong>24 Steps</strong>
+              <span>Pipeline</span>
+            </div>
+            <div class="project-featured__hl">
+              <strong>90%+</strong>
+              <span>Accuracy</span>
+            </div>
+          </div>
+          <div class="project-featured__tech">
+            <span>Python</span><span>LangChain</span><span>OpenAI</span><span>Playwright</span><span>Docker</span><span>SQLite</span>
+          </div>
+          <div class="project-featured__actions">
+            <a href="#" class="btn btn--primary btn--sm">View on GitHub</a>
+          </div>
+        </div>
+        <div class="project-featured__visual">
+          <div class="project-featured__arch">
+            <div class="arch-layer arch-layer--1">
+              <span class="arch-num">L1</span>
+              <span>Configuration</span>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-layer arch-layer--2">
+              <span class="arch-num">L2</span>
+              <span>Query Planning (LLM)</span>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-layer arch-layer--3">
+              <span class="arch-num">L3–5</span>
+              <span>Browser Automation + Extraction</span>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-layer arch-layer--4">
+              <span class="arch-num">L6</span>
+              <span>LLM Semantic Engine</span>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-layer arch-layer--5">
+              <span class="arch-num">L7–8</span>
+              <span>Scoring + Storage</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured project 2 — large card -->
+      <div class="project-featured project-featured--alt">
+        <div class="project-featured__visual project-featured__visual--diagram">
+          <div class="flow-diagram">
+            <div class="flow-node flow-node--start">🚀 User Prompt</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node flow-node--planner">🧠 Planner Agent</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node flow-node--arch">🏗️ Architect Agent</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node flow-node--coder">💻 Coder Agent</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node flow-node--end">✅ Complete Project</div>
+          </div>
+        </div>
+        <div class="project-featured__content">
+          <span class="project-featured__label">Agentic AI System</span>
+          <h3 class="project-featured__title">Plan-to-Code AI<br /><span class="project-featured__subtitle">Coder Buddy</span></h3>
+          <p class="project-featured__desc">
+            An AI-powered coding assistant built with LangGraph that works like a multi-agent development team. Takes a natural language request and transforms it into a complete, working project — file by file — using real developer workflows across three specialized agents.
+          </p>
+          <div class="project-featured__tech">
+            <span>LangGraph</span><span>LangChain</span><span>Groq</span><span>Python</span><span>uv</span>
+          </div>
+          <div class="project-featured__actions">
+            <a href="#" class="btn btn--primary btn--sm">View on GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2-col project cards -->
+      <div class="projects__grid">
+
+        <div class="project-card">
+          <div class="project-card__header">
+            <div class="project-card__icon">✍️</div>
+            <div class="project-card__links">
+              <a href="#" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">LinkedIn Post Generator</h3>
+          <p class="project-card__desc">
+            Analyzes a creator's past LinkedIn posts and generates new content that perfectly matches their writing style, tone, language, and preferred post length using Few-Shot Learning.
+          </p>
+          <div class="project-card__features">
+            <span>✅ Style extraction</span>
+            <span>✅ Few-shot learning</span>
+            <span>✅ Topic selection UI</span>
+          </div>
+          <div class="project-card__tech">
+            <span>Python</span><span>Streamlit</span><span>LangChain</span><span>Groq</span><span>Llama 3.3 70B</span><span>Pandas</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__header">
+            <div class="project-card__icon">📧</div>
+            <div class="project-card__links">
+              <a href="#" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Cold Email Generator</h3>
+          <p class="project-card__desc">
+            Transforms job postings into personalized, ready-to-send cold emails for service companies. Scrapes careers pages, analyzes requirements with LLMs, and matches portfolio using ChromaDB vector search.
+          </p>
+          <div class="project-card__features">
+            <span>✅ Careers page scraping</span>
+            <span>✅ LLM requirement analysis</span>
+            <span>✅ Portfolio matching</span>
+          </div>
+          <div class="project-card__tech">
+            <span>Python</span><span>LangChain</span><span>Groq</span><span>Streamlit</span><span>Selenium</span><span>ChromaDB</span>
+          </div>
+        </div>
+
+        <div class="project-card project-card--wide project-card--wip">
+          <div class="project-card__header">
+            <div class="project-card__icon">🔬</div>
+            <div class="project-card__wip-badge">
+              <span class="wip-dot"></span>
+              <span>In Progress</span>
+            </div>
+          </div>
+          <h3 class="project-card__title">Cloud Monitoring Agents <span class="project-card__badge">@ RIB Software</span></h3>
+          <div class="project-card__wip-status">
+            <div class="wip-status-bar">
+              <div class="wip-status-fill"></div>
+            </div>
+            <span class="wip-status-label">🚧 Currently building this at RIB Software — stay tuned!</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow">Academic Background</span>
+        <h2 class="section__title">Education</h2>
+      </div>
+      <div class="edu__grid">
+        <div class="edu__card edu__card--primary">
+          <div class="edu__icon">🎓</div>
+          <div class="edu__content">
+            <span class="edu__period">2023 — 2026 (Pursuing)</span>
+            <h3 class="edu__degree">B.E. in Computer Engineering</h3>
+            <p class="edu__institution">SPPU Pune University</p>
+            <div class="edu__cgpa">
+              <span class="edu__cgpa-num">9.05</span>
+              <span class="edu__cgpa-label">CGPA</span>
+            </div>
+          </div>
+        </div>
+        <div class="edu__card">
+          <div class="edu__icon">📚</div>
+          <div class="edu__content">
+            <span class="edu__period">2020 — 2023</span>
+            <h3 class="edu__degree">Diploma in Computer Engineering</h3>
+            <p class="edu__institution">Government Polytechnic Chhatrapati Sambhajinagar</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs">
+        <h3 class="certs__title">Certifications</h3>
+        <div class="certs__grid">
+          <div class="cert__badge">
+            <span class="cert__icon">☁️</span>
+            <span>Azure</span>
+          </div>
+          <div class="cert__badge">
+            <span class="cert__icon">🤖</span>
+            <span>AI / GenAI</span>
+          </div>
+          <div class="cert__badge">
+            <span class="cert__icon">🐍</span>
+            <span>Python</span>
+          </div>
+          <div class="cert__badge">
+            <span class="cert__icon">🌐</span>
+            <span>Cloud Computing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT CREATOR -->
+  <section class="section creator">
+    <div class="container">
+      <div class="creator__inner">
+        <div class="creator__text">
+          <span class="section__eyebrow">Beyond Engineering</span>
+          <h2 class="section__title">Content Creator</h2>
+          <p>I share insights on AI, technology, and innovation through LinkedIn posts, YouTube videos, and technical blogs — helping bridge the gap between cutting-edge AI research and practical applications.</p>
+          <div class="creator__channels">
+            <div class="creator__channel">
+              <span>💼</span>
+              <span>LinkedIn Posts — AI Insights & Projects</span>
+            </div>
+            <div class="creator__channel">
+              <span>▶️</span>
+              <span>YouTube Videos — Technical Tutorials</span>
+            </div>
+            <div class="creator__channel">
+              <span>✍️</span>
+              <span>Blogs — Deep Dives on AI Engineering</span>
+            </div>
+          </div>
+          <a href="https://linkedin.com/in/" target="_blank" class="btn btn--primary">Visit LinkedIn →</a>
+        </div>
+        <div class="creator__visual">
+          <div class="creator__post">
+            <div class="creator__post-header">
+              <div class="creator__post-avatar">PS</div>
+              <div>
+                <strong>Pavan Shirsath</strong>
+                <p>AI Engineer | GenAI Developer</p>
+              </div>
+            </div>
+            <p class="creator__post-text">
+              🚀 Just built an AI-Powered LinkedIn Post Generator using Few-Shot Learning and Llama 3.3 70B via Groq! It analyzes your writing style and generates new posts that sound exactly like you...
+            </p>
+            <div class="creator__post-tags">
+              #GenerativeAI #LLM #LangChain #AIProjects
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__eyebrow">Let's Connect</span>
+        <h2 class="section__title">Get In Touch</h2>
+        <p class="section__sub">Open to full-time AI/GenAI roles, collaborations, and interesting conversations.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📧</span>
+            <div>
+              <span class="contact__detail-label">Email</span>
+              <a href="mailto:pavanshir60@gmail.com" class="contact__detail-value">pavanshir60@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📞</span>
+            <div>
+              <span class="contact__detail-label">Phone</span>
+              <a href="tel:+919322394783" class="contact__detail-value">+91-9322394783</a>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📍</span>
+            <div>
+              <span class="contact__detail-label">Location</span>
+              <span class="contact__detail-value">Nashik, Maharashtra, India</span>
+            </div>
+          </div>
+          <div class="contact__socials">
+            <a href="https://github.com/" target="_blank" class="contact__social">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://linkedin.com/in/" target="_blank" class="contact__social">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form__group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Let's build something together..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message →</button>
+          <div class="form__success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="footer__logo">PS</span>
+          <p>Pavan Shirsath — AI Engineer</p>
+        </div>
+        <div class="footer__links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer__copy">© 2026 Pavan Shirsath. Built with passion for AI.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
